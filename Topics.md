@@ -80,3 +80,5 @@ Role:
 ## sign_detection
 - Publishers:
   - sign_detect.py
+- Subscribers:
+  - central_control.py
