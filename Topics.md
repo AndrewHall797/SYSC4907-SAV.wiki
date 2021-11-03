@@ -93,12 +93,12 @@ Role:
 
 ## throttling
 - Publishers:
-  cruise_control.py
+  - cruise_control.py
 - Subscribers:
-  central_control.py
+  - central_control.py
 
 ## braking
 - Publishers:
-  cruise_control.py
+  - cruise_control.py
 - Subscribers:
-  central_control.py
+  - central_control.py
