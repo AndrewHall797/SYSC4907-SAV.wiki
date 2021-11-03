@@ -82,3 +82,23 @@ Role:
   - sign_detect.py
 - Subscribers:
   - central_control.py
+
+## steering
+- Publishers:
+  - cruise_control.py
+  - lane_keep_assist.py
+  - mapping_navigation.py
+- Subscribers:
+  - central_control.py
+
+## throttling
+- Publishers:
+  cruise_control.py
+- Subscribers:
+  central_control.py
+
+## braking
+- Publishers:
+  cruise_control.py
+- Subscribers:
+  central_control.py
