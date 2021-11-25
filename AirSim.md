@@ -14,7 +14,7 @@
 ## City
 - includes cars, pedestrians, more complex road layouts, more complex intersections
 
-## Sleep and Spin General Information
+# Sleep and Spin General Information
 
 * A spin() or sleep() call is required for subscriber events to be processed
 
