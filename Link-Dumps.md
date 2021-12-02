@@ -116,4 +116,40 @@
 
 ![](https://s2.googleusercontent.com/s2/favicons?sz=32&domain=mapillary.com)  [Mapillary](https://www.mapillary.com/dataset/trafficsign)
 
+![](https://s2.googleusercontent.com/s2/favicons?sz=32&domain=youtube.com)  [How to Train YOLOv4 on a Custom Dataset (PyTorch) - YouTube](https://www.youtube.com/watch?v=9hVgyeI4g4o)
 
+![](https://s2.googleusercontent.com/s2/favicons?sz=32&domain=google.ca)  [traffic sign dataset - Google Search](https://www.google.ca/search?q=traffic+sign+dataset&ei=RqhjYfKVDPai5NoP2Kub2As&oq=traffic+sign+dataset&gs_lcp=Cgdnd3Mtd2l6EAMYADIFCAAQkQIyBAgAEEMyBwgAELEDEEMyBwgAEMkDEEMyBAgAEEMyBAgAEEMyBQgAEJECMgQIABBDMgUIABCABDIICAAQgAQQsQM6CwgAEIAEELEDEIMBOg4ILhCABBCxAxDHARDRAzoOCC4QgAQQsQMQxwEQowI6CAguELEDEIMBOgsILhCABBCxAxCDAToICC4QgAQQsQNKBAhBGABQmdgIWIzdCGCl4whoAHACeACAAX-IAZoCkgEDMi4xmAEAoAEBwAEB&sclient=gws-wiz)
+
+![](https://s2.googleusercontent.com/s2/favicons?sz=32&domain=towardsdatascience.com)  [Building a Road Sign Classifier in Keras | by Nushaine Ferdinand | Towards Data Science](https://towardsdatascience.com/building-a-road-sign-classifier-in-keras-764df99fdd6a)
+
+![](https://s2.googleusercontent.com/s2/favicons?sz=32&domain=wandb.ai)  [How are your YOLOv5 models doing? – Weights & Biases](https://wandb.ai/cayush/yoloV5/reports/How-are-your-YOLOv5-models-doing---VmlldzoyNjM3MTY)
+
+![](https://s2.googleusercontent.com/s2/favicons?sz=32&domain=blog.roboflow.com)  [Education - Roboflow Blog](https://blog.roboflow.com/tag/education/)
+
+![](https://s2.googleusercontent.com/s2/favicons?sz=32&domain=blog.roboflow.com)  [OpenAI's CLIP is the most important advancement in computer vision this year](https://blog.roboflow.com/openai-clip/)
+
+![](https://s2.googleusercontent.com/s2/favicons?sz=32&domain=stackoverflow.com)  [computer vision - High mAP@50 with low precision and recall. What does it mean and what metric should be more important? - Stack Overflow](https://stackoverflow.com/questions/62973155/high-map50-with-low-precision-and-recall-what-does-it-mean-and-what-metric-sho)
+
+![](https://s2.googleusercontent.com/s2/favicons?sz=32&domain=stackoverflow.com)  [machine learning - What is the mAP metric and how is it calculated? - Stack Overflow](https://stackoverflow.com/questions/36274638/what-is-the-map-metric-and-how-is-it-calculated)
+
+![](https://s2.googleusercontent.com/s2/favicons?sz=32&domain=cocodataset.org)  [COCO - Common Objects in Context](https://cocodataset.org/#detection-eval)
+
+![](https://s2.googleusercontent.com/s2/favicons?sz=32&domain=github.com)  [microsoft/AutonomousDrivingCookbook: Scenarios, tutorials and demos for Autonomous Driving](https://github.com/Microsoft/AutonomousDrivingCookbook)
+
+![](https://s2.googleusercontent.com/s2/favicons?sz=32&domain=github.com)  [AutonomousDrivingCookbook/AirSimE2EDeepLearning at master · microsoft/AutonomousDrivingCookbook](https://github.com/microsoft/AutonomousDrivingCookbook/tree/master/AirSimE2EDeepLearning)
+
+![](https://s2.googleusercontent.com/s2/favicons?sz=32&domain=github.com)  [AutonomousDrivingCookbook/DataExplorationAndPreparation.ipynb at master · microsoft/AutonomousDrivingCookbook](https://github.com/microsoft/AutonomousDrivingCookbook/blob/master/AirSimE2EDeepLearning/DataExplorationAndPreparation.ipynb)
+
+![](https://s2.googleusercontent.com/s2/favicons?sz=32&domain=github.com)  [AutonomousDrivingCookbook/TrainModel.ipynb at master · microsoft/AutonomousDrivingCookbook](https://github.com/microsoft/AutonomousDrivingCookbook/blob/master/AirSimE2EDeepLearning/TrainModel.ipynb)
+
+![](https://s2.googleusercontent.com/s2/favicons?sz=32&domain=github.com)  [AutonomousDrivingCookbook/TestModel.ipynb at master · microsoft/AutonomousDrivingCookbook](https://github.com/microsoft/AutonomousDrivingCookbook/blob/master/AirSimE2EDeepLearning/TestModel.ipynb)
+
+![](https://s2.googleusercontent.com/s2/favicons?sz=32&domain=keras.io)  [Keras: the Python deep learning API](https://keras.io/)
+
+![](https://s2.googleusercontent.com/s2/favicons?sz=32&domain=tensorflow.org)  [TensorFlow](https://www.tensorflow.org/)
+
+![](https://s2.googleusercontent.com/s2/favicons?sz=32&domain=neuralnetworksanddeeplearning.com)  [Neural networks and deep learning](http://neuralnetworksanddeeplearning.com/chap1.html)
+
+![](https://s2.googleusercontent.com/s2/favicons?sz=32&domain=neuralnetworksanddeeplearning.com)  [Neural networks and deep learning](http://neuralnetworksanddeeplearning.com/chap2.html)
+
+![](https://s2.googleusercontent.com/s2/favicons?sz=32&domain=neuralnetworksanddeeplearning.com)  [Neural networks and deep learning](http://neuralnetworksanddeeplearning.com/chap3.html)
