@@ -1,1 +1,3 @@
 - callback function have style `handle_something()`
+- use typing hints where possible
+- respect Python styling conventions
