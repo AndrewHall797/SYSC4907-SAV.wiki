@@ -9,6 +9,7 @@
 - https://www.kaggle.com/valentynsichkar/traffic-signs-dataset-in-yolo-format
 
 # Training:
+- You can either do it on Google Colab or locally. Locally is usually faster if you have a pretty good Nvidia GPU.
 - https://blog.roboflow.com/how-to-train-yolov5-on-a-custom-dataset/
 - https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb#scrollTo=wbvMlHd_QwMG
 
