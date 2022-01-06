@@ -12,15 +12,15 @@
 - You can either do it on Google Colab or locally. Locally is usually faster if you have a pretty good Nvidia GPU.
 - https://blog.roboflow.com/how-to-train-yolov5-on-a-custom-dataset/
 - https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb#scrollTo=wbvMlHd_QwMG
-
-# Runtime:
 - So this should run on both Windows and Linux.
-- Document setup process so other members can setup easily
 
-## WSL
+## WSL?
 - CUDA: https://developer.nvidia.com/cuda/wsl/download
 - Pytorch: https://pytorch.org/get-started/locally/
 - YOLOv5: https://github.com/ultralytics/yolov5
+
+# Deployment:
+- https://github.com/wang-xinyu/tensorrtx
 
 # Implementation/Integration
 - Need to properly look into
