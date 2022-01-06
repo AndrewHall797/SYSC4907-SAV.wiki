@@ -14,7 +14,10 @@
 - https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb#scrollTo=wbvMlHd_QwMG
 
 # Runtime:
-On WSL?:
+- So this should run on both Windows and Linux.
+- Document setup process so other members can setup easily
+
+## WSL
 - CUDA: https://developer.nvidia.com/cuda/wsl/download
 - Pytorch: https://pytorch.org/get-started/locally/
 - YOLOv5: https://github.com/ultralytics/yolov5
