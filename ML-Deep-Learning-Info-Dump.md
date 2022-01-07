@@ -21,6 +21,7 @@
 
 # Deployment:
 - https://github.com/wang-xinyu/tensorrtx
+- https://developer.nvidia.com/rdp/cudnn-download
 - https://developer.nvidia.com/nvidia-tensorrt-8x-download
 
 # Implementation/Integration
