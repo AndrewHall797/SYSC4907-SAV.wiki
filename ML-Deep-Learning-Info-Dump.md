@@ -21,6 +21,7 @@
 
 # Deployment:
 - https://github.com/wang-xinyu/tensorrtx
+- https://developer.nvidia.com/nvidia-tensorrt-8x-download
 
 # Implementation/Integration
 - Need to properly look into
