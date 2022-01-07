@@ -21,7 +21,9 @@
 
 # Deployment:
 - https://github.com/wang-xinyu/tensorrtx
+- https://docs.nvidia.com/deeplearning/tensorrt/install-guide/index.html#installing
 - https://developer.nvidia.com/rdp/cudnn-download
+- https://developer.nvidia.com/rdp/cudnn-archive
 - https://developer.nvidia.com/nvidia-tensorrt-8x-download
 
 # Implementation/Integration
